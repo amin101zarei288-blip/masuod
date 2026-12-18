@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1612"/><stop offset="1" stop-color="#3a2a16"/>
+    </linearGradient>
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c56e"/><stop offset="1" stop-color="#d98b25"/>
+    </linearGradient>
+    <linearGradient id="patty" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#774026"/><stop offset="1" stop-color="#3a1d10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#f4a51c" stop-opacity=".28"/><stop offset="1" stop-color="#f4a51c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity=".45"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="450" cy="470" r="430" fill="url(#glow)"/>
+  <g filter="url(#shadow)" transform="translate(90 210)">
+    <path d="M90 250C90 110 230 30 360 30S630 110 630 250Z" fill="url(#bun)"/>
+    <g fill="#fff4d9" opacity=".9"><ellipse cx="230" cy="150" rx="12" ry="7" transform="rotate(-20 230 150)"/><ellipse cx="320" cy="105" rx="11" ry="6" transform="rotate(15 320 105)"/><ellipse cx="430" cy="130" rx="13" ry="7" transform="rotate(-10 430 130)"/><ellipse cx="510" cy="170" rx="10" ry="6" transform="rotate(25 510 170)"/></g>
+    <path d="M72 250h576l-18 52H90Z" fill="#7dbb45"/>
+    <path d="M84 302h552l-10 80H94Z" fill="url(#patty)"/>
+    <path d="M98 382h524l12 46H86Z" fill="#f2b52c"/>
+    <path d="M84 428h552l-14 62H98Z" fill="url(#patty)"/>
+    <path d="M96 490h528l-18 48H114Z" fill="#7dbb45"/>
+    <path d="M120 538h480c0 78-98 132-240 132S120 616 120 538Z" fill="url(#bun)"/>
+  </g>
+  <g fill="#f4a51c" opacity=".7"><circle cx="120" cy="880" r="8"/><circle cx="780" cy="780" r="6"/><circle cx="700" cy="950" r="10"/><circle cx="190" cy="730" r="5"/></g>
+</svg>

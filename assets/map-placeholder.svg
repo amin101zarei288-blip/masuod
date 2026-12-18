@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#d9d4cc" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="700" fill="#eef0ea"/>
+  <rect width="1200" height="700" fill="url(#grid)"/>
+  <path d="M0 520C220 480 330 360 520 350S850 420 1200 300" fill="none" stroke="#fff" stroke-width="46"/>
+  <path d="M0 520C220 480 330 360 520 350S850 420 1200 300" fill="none" stroke="#d7d2c8" stroke-width="2"/>
+  <path d="M180 0C220 160 300 250 430 340S620 520 700 700" fill="none" stroke="#fff" stroke-width="32"/>
+  <path d="M980 0C930 160 880 280 790 390S650 560 620 700" fill="none" stroke="#fff" stroke-width="32"/>
+  <path d="M0 180C260 220 470 150 700 180S1010 250 1200 180" fill="none" stroke="#fff" stroke-width="24"/>
+  <g font-family="Tahoma, Arial, sans-serif" font-size="20" fill="#8a857c">
+    <text x="80" y="120">بلوار لاله</text>
+    <text x="880" y="560">تهران</text>
+    <text x="300" y="640">P8W8+V38</text>
+  </g>
+  <g transform="translate(600 350)">
+    <circle r="54" fill="#f4a51c" opacity=".18"/>
+    <circle r="30" fill="#f4a51c" opacity=".3"/>
+    <path d="M0-34c-16 0-29 13-29 29 0 22 29 48 29 48s29-26 29-48c0-16-13-29-29-29z" fill="#141414"/>
+    <circle cy="-5" r="10" fill="#f4a51c"/>
+  </g>
+</svg>

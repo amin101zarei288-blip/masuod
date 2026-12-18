@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#201a11"/><stop offset="1" stop-color="#3a2a16"/></linearGradient>
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7cb7c"/><stop offset="1" stop-color="#d48722"/></linearGradient>
+    <linearGradient id="patty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a20"/><stop offset="1" stop-color="#2f180d"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="380" r="330" fill="#f4a51c" opacity=".12"/>
+  <g transform="translate(80 145) scale(.86)">
+    <path d="M80 230C80 100 215 20 340 20S600 100 600 230Z" fill="url(#bun)"/>
+    <path d="M64 230h552l-16 46H80Z" fill="#6faf3e"/>
+    <path d="M76 276h528l-8 70H84Z" fill="url(#patty)"/>
+    <path d="M90 346h500l10 40H80Z" fill="#f4a51c"/>
+    <path d="M78 386h524l-12 60H90Z" fill="url(#patty)"/>
+    <path d="M92 446h496l-16 42H108Z" fill="#6faf3e"/>
+    <path d="M112 488h456c0 72-92 124-228 124S112 560 112 488Z" fill="url(#bun)"/>
+  </g>
+</svg>

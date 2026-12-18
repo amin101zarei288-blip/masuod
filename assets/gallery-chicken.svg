@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15120e"/><stop offset="1" stop-color="#342718"/></linearGradient>
+    <linearGradient id="bun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7cb7c"/><stop offset="1" stop-color="#d48722"/></linearGradient>
+    <linearGradient id="patty" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8892d"/><stop offset="1" stop-color="#2f180d"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="400" cy="420" r="340" fill="#f7be45" opacity=".1"/>
+  <g filter="url(#sh)" transform="translate(55 150) scale(.9)">
+    <path d="M80 230C80 100 215 20 340 20S600 100 600 230Z" fill="url(#bun)"/>
+    <g fill="#fff0ce" opacity=".8"><ellipse cx="220" cy="130" rx="11" ry="6" transform="rotate(-20 220 130)"/><ellipse cx="330" cy="90" rx="12" ry="6"/><ellipse cx="440" cy="125" rx="10" ry="6" transform="rotate(15 440 125)"/></g>
+    <path d="M64 230h552l-16 46H80Z" fill="#6faf3e"/>
+    <path d="M76 276h528l-8 70H84Z" fill="url(#patty)"/>
+    <path d="M90 346h500l10 40H80Z" fill="#f7be45"/>
+    <path d="M78 386h524l-12 60H90Z" fill="url(#patty)"/>
+    <path d="M92 446h496l-16 42H108Z" fill="#6faf3e"/>
+    <path d="M112 488h456c0 72-92 124-228 124S112 560 112 488Z" fill="url(#bun)"/>
+  </g>
+</svg>
